@@ -1,0 +1,2 @@
+# kadai02_janken_rich_github_pages
+じゃんけんアプリリッチver_githubページ用
